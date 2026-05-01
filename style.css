@@ -1,0 +1,77 @@
+:root {
+    --primary-neon: #00ffcc;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+body, html {
+    margin: 0;
+    height: 100%;
+    font-family: 'Fira Code', monospace; /* Tipografía técnica */
+    background: radial-gradient(circle, #1a1a2e 0%, #0f0f1a 100%);
+    color: white;
+    overflow: hidden;
+}
+
+.desktop {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Efecto Glassmorphism */
+.glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+}
+
+.window {
+    width: 600px;
+    height: 350px;
+}
+
+.window-header {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    border-radius: 12px 12px 0 0;
+}
+
+.dot { height: 12px; width: 12px; border-radius: 50%; margin-right: 8px; }
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+.window-content {
+    padding: 20px;
+    font-size: 14px;
+}
+
+.text-neon {
+    color: var(--primary-neon);
+    text-shadow: 0 0 5px var(--primary-neon);
+    margin-bottom: 5px;
+}
+
+.taskbar {
+    position: absolute;
+    bottom: 20px;
+    width: 80%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.start-btn {
+    font-weight: bold;
+    color: var(--primary-neon);
+    margin-right: 30px;
+    cursor: pointer;
+}
